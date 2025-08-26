@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1755800127170,
+    "title": "Mr. Hamilton",
+    "author": "Sarah cracked IT!",
+    "yearOfPublishing": 2025,
+    "quantity": 10
+  },
+  {
+    "id": 1755800335763,
+    "title": "how we hacked the code",
+    "author": "Sarah",
+    "yearOfPublishing": 2006,
+    "quantity": 20
+  },
+  {
+    "id": 1755800923215,
+    "title": "",
+    "author": "",
+    "yearOfPublishing": 0,
+    "quantity": 0
+  },
+  {
+    "id": 1755800951247,
+    "title": "",
+    "author": "",
+    "yearOfPublishing": "",
+    "quantity": ""
+  },
+  {
+    "id": 1755800989040,
+    "title": "",
+    "author": "",
+    "yearOfPublishing": "",
+    "quantity": ""
+  },
+  {
+    "id": 1755801097022,
+    "title": "",
+    "author": "",
+    "yearOfPublishing": "",
+    "quantity": ""
+  },
+  {
+    "id": 1755801197653,
+    "title": "ABC",
+    "author": "ABEL",
+    "yearOfPublishing": 0,
+    "quantity": 3
+  },
+  {
+    "id": 1755801517598,
+    "title": "AC",
+    "author": "drake",
+    "yearOfPublishing": 2000,
+    "quantity": 10
+  },
+  {
+    "id": 1756232302097
+  }
+]

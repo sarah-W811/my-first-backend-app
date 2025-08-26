@@ -1,0 +1,19 @@
+{
+  "name": "my-first-backend-app",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": "https://github.com/sarah-W811/my-first-backend-app.git",
+  "author": "sarah-W811 <sarah.wokoma.sw@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "fs": "^0.0.1-security",
+    "nodemon": "^3.1.10"
+  }
+}
